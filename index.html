@@ -33,7 +33,7 @@ footer{background:#172019;color:#d8d9cf;padding:35px 0}.foot{display:flex;justif
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#">GOIMA <span style="font-weight:400">KITCHENS</span><small>DESIGN • CRAFT • LIVING</small></a>
-<nav class="links"><a href="#about">Our approach</a><a href="#work">Projects</a><a href="#services">Services</a><a href="#process">Process</a></nav>
+<nav class="links"><a href="about.html">About</a><a href="kitchen-designs.html">Designs</a><a href="kitchen-cabinets.html">Cabinets</a><a href="materials.html">Materials</a><a href="kitchen-shutters.html">Shutters</a><a href="accessories.html">Accessories</a><a href="projects.html">Gallery</a><a href="for-architects.html">For architects</a><a href="contact.html">Contact</a></nav>
 <a class="nav-cta" href="#contact">Book a consultation</a>
 </div></header>
 <main>
@@ -60,7 +60,7 @@ footer{background:#172019;color:#d8d9cf;padding:35px 0}.foot{display:flex;justif
 <div class="service-grid">
 <div class="service"><span class="num">01</span><h3>Modular kitchens</h3><p>Personalised kitchen layouts, smart storage and carefully selected finishes, designed to suit your home and lifestyle.</p></div>
 <div class="service"><span class="num">02</span><h3>Custom cabinetry</h3><p>Kitchen cabinets manufactured to your requirements, with attention to dimensions, materials, finishes and everyday functionality.</p></div>
-<div class="service"><span class="num">03</span><h3>Storage & wardrobes</h3><p>Practical, elegant storage solutions designed to bring order and ease to everyday life.</p></div>
+<div class="service"><span class="num">03</span><h3>Shutters, accessories & fittings</h3><p>Kitchen shutters, laminates, accessories and fittings selected to bring the overall kitchen design together.</p></div>
 </div></section>
 <section class="process" id="process"><div class="wrap"><div class="kicker" style="color:#b8c0ad">The experience</div><h2>From first conversation<br>to your favourite room.</h2>
 <div class="steps">
@@ -71,14 +71,14 @@ footer{background:#172019;color:#d8d9cf;padding:35px 0}.foot{display:flex;justif
 </div></div></section>
 <section class="quote"><div class="wrap"><span>A thought worth designing around</span><blockquote>“The best spaces don't just look beautiful. They make everyday life feel better.”</blockquote><span>GOIMA KITCHENS</span></div></section>
 <section class="contact wrap" id="contact">
-<div><div class="kicker">Let's create something</div><h2>Your dream kitchen<br>starts here.</h2><p>Tell us a little about your project. Our team can help you take the next step.</p><p><strong>GOIMA KITCHENS</strong><br>[Phone / WhatsApp]<br>[Email address]<br>Ahmedabad, Gujarat, India</p></div>
-<form class="contact-form" onsubmit="event.preventDefault(); const d=new FormData(this); const msg=`Hello GOIMA KITCHENS, I'm interested in a consultation.%0AName: ${encodeURIComponent(d.get('name'))}%0APhone: ${encodeURIComponent(d.get('phone'))}%0AProject: ${encodeURIComponent(d.get('project'))}%0AMessage: ${encodeURIComponent(d.get('message'))}`; window.location.href='https://wa.me/91XXXXXXXXXX?text='+msg;">
+<div><div class="kicker">Let's create something</div><h2>Your dream kitchen<br>starts here.</h2><p>Tell us a little about your project. Our team can help you take the next step.</p><p><strong>GOIMA KITCHENS</strong><br>Ahmedabad, Gujarat, India</p></div>
+<form class="contact-form" name="goima-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="thank-you.html"><input type="hidden" name="form-name" value="goima-enquiry"><p hidden><label>Do not fill this out: <input name="bot-field"></label></p>
 <input name="name" placeholder="Your name" required>
 <input name="phone" placeholder="Phone number" required>
-<select name="project"><option value="">What are you planning?</option><option>Modular kitchen</option><option>Custom cabinetry</option><option>Wardrobes & storage</option><option>Other</option></select>
+<select name="project"><option value="">What are you planning?</option><option>Modular kitchen</option><option>Kitchen cabinets / carcasses</option><option>Kitchen shutters</option><option>Accessories and fittings</option><option>Other</option></select>
 <textarea name="message" placeholder="Tell us about your space (optional)"></textarea>
 <button type="submit">Send an enquiry ↗</button>
-<small style="color:#888">Contact details and WhatsApp number are placeholders and must be updated before publishing.</small>
+<small style="color:#888">Your enquiry will be submitted through this website.</small>
 </form>
 </section>
 </main>
